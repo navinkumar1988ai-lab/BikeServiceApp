@@ -9,7 +9,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#2563eb"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.bikeservice.app"
@@ -19,7 +21,12 @@
         "backgroundColor": "#2563eb"
       },
       "package": "com.bikeservice.app",
-      "permissions": ["android.permission.CAMERA", "android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE"]
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "plugins": [
       [
@@ -28,7 +35,14 @@
           "photosPermission": "Allow the app to access your photos for job cards and bills.",
           "cameraPermission": "Allow the app to use your camera to capture job cards and bills."
         }
-      ]
-    ]
+      ],
+      "expo-asset",
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a2549987-d0c2-4f04-b9ec-e88a7c54ac17"
+      }
+    }
   }
 }
